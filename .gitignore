@@ -1,0 +1,4 @@
+node_modules/
+rust/target/
+asm/bin/
+asm/obj/

@@ -1,0 +1,11 @@
+{
+  "name": "eventsmanager",
+  "version": "2.0.0",
+  "description": "Tiny, fast pub/sub and RPC bus over TCP with TLS-PSK authentication. Zero dependencies.",
+  "main": "index.js",
+  "license": "Apache-2.0",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "bench": "node bench.js"
+  }
+}
